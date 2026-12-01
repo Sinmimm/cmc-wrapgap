@@ -1,0 +1,156 @@
+{
+  "fetched_at": "2026-12-01T22:05:02.277Z",
+  "source": "CoinMarketCap Keyless Public API (https://pro-api.coinmarketcap.com/public-api)",
+  "endpoints": {
+    "/v3/cryptocurrency/listings/latest": {
+      "timestamp": "2026-12-01T22:05:05.432Z",
+      "error_code": "0",
+      "error_message": "",
+      "elapsed": 9,
+      "credit_count": 1
+    },
+    "/v3/fear-and-greed/latest": {
+      "timestamp": "2026-12-01T22:05:13.312Z",
+      "error_code": "0",
+      "error_message": "",
+      "elapsed": 2,
+      "credit_count": 1
+    },
+    "/v1/global-metrics/quotes/latest": {
+      "timestamp": "2026-12-01T22:05:21.509Z",
+      "error_code": 0,
+      "error_message": null,
+      "elapsed": 2,
+      "credit_count": 1,
+      "notice": null
+    }
+  },
+  "errors": {},
+  "credit_count_total": 3,
+  "top10": [
+    {
+      "id": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "cmc_rank": 1,
+      "price_usd": 60253.77621676231,
+      "market_cap_usd": 1212301458448.0415,
+      "volume_24h_usd": 31303192353.444572,
+      "percent_change_24h": 1.986337668028,
+      "last_updated": "2026-12-01T22:04:48.025Z"
+    },
+    {
+      "id": 1027,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "cmc_rank": 2,
+      "price_usd": 1676.881001079055,
+      "market_cap_usd": 205029744530.89847,
+      "volume_24h_usd": 11595595799.753462,
+      "percent_change_24h": 1.746982456628,
+      "last_updated": "2026-12-01T22:04:48.240Z"
+    },
+    {
+      "id": 825,
+      "name": "Tether USDt",
+      "symbol": "USDT",
+      "cmc_rank": 3,
+      "price_usd": 0.999073352701565,
+      "market_cap_usd": 173184794299.5529,
+      "volume_24h_usd": 59411798575.01439,
+      "percent_change_24h": 0.021947962331,
+      "last_updated": "2026-12-01T22:04:48.141Z"
+    },
+    {
+      "id": 1839,
+      "name": "BNB",
+      "symbol": "BNB",
+      "cmc_rank": 4,
+      "price_usd": 569.518336950194,
+      "market_cap_usd": 74897113165.61055,
+      "volume_24h_usd": 1170172372.873037,
+      "percent_change_24h": 3.405110604082,
+      "last_updated": "2026-12-01T22:04:48.124Z"
+    },
+    {
+      "id": 3408,
+      "name": "USDC",
+      "symbol": "USDC",
+      "cmc_rank": 5,
+      "price_usd": 0.9999285106489832,
+      "market_cap_usd": 68816127016.68459,
+      "volume_24h_usd": 12577352275.966711,
+      "percent_change_24h": -0.006256934776,
+      "last_updated": "2026-12-01T22:04:48.124Z"
+    },
+    {
+      "id": 52,
+      "name": "XRP",
+      "symbol": "XRP",
+      "cmc_rank": 6,
+      "price_usd": 0.9560842140424595,
+      "market_cap_usd": 60727225237.302826,
+      "volume_24h_usd": 1399362488.4688363,
+      "percent_change_24h": 2.301753923883,
+      "last_updated": "2026-12-01T22:04:48.124Z"
+    },
+    {
+      "id": 5426,
+      "name": "Solana",
+      "symbol": "SOL",
+      "cmc_rank": 7,
+      "price_usd": 73.10546146335794,
+      "market_cap_usd": 43321950352.49551,
+      "volume_24h_usd": 2305904467.550499,
+      "percent_change_24h": 2.335776602069,
+      "last_updated": "2026-12-01T22:04:48.084Z"
+    },
+    {
+      "id": 1958,
+      "name": "TRON",
+      "symbol": "TRX",
+      "cmc_rank": 8,
+      "price_usd": 0.28978081590554017,
+      "market_cap_usd": 27548794810.243134,
+      "volume_24h_usd": 430166530.48302937,
+      "percent_change_24h": -1.330910219168,
+      "last_updated": "2026-12-01T22:04:48.174Z"
+    },
+    {
+      "id": 32196,
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "cmc_rank": 9,
+      "price_usd": 68.17020408109768,
+      "market_cap_usd": 17162906241.592003,
+      "volume_24h_usd": 1220876276.9650915,
+      "percent_change_24h": 3.472481533025,
+      "last_updated": "2026-12-01T22:04:48.220Z"
+    },
+    {
+      "id": 1437,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "cmc_rank": 10,
+      "price_usd": 844.2999352327739,
+      "market_cap_usd": 14346753032.324276,
+      "volume_24h_usd": 950117093.2593975,
+      "percent_change_24h": 6.361340407574,
+      "last_updated": "2026-12-01T22:04:48.043Z"
+    }
+  ],
+  "fear_greed": {
+    "value": 11,
+    "update_time": "2026-12-01T21:53:10.034Z",
+    "value_classification": "Extreme fear"
+  },
+  "global_metrics": {
+    "total_market_cap_usd": 2069956040638.7036,
+    "total_volume_24h_usd": 72689644589.82,
+    "btc_dominance": 58.563650360517,
+    "eth_dominance": 9.907131642229,
+    "active_cryptocurrencies": 7795,
+    "active_exchanges": 989,
+    "last_updated": "2026-12-01T22:03:59.999Z"
+  }
+}
